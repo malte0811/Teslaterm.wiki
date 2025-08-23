@@ -1,10 +1,10 @@
-After you have [connected](Connecting.md) to your UD3 you should see the interface below:
+After you have [connected](Connecting) to your UD3 you should see the interface below:
 
 ![main tt ui](images/main-ui.png)
 
 The main UI elements are:
 - The menu at the top left: The Commands menu provides shortcuts for some important commands in basic coil operation,
-  e.g. bus control. The other menu items are used for [music](Music.md) and scripting (TODO link).
+  e.g. bus control. The other menu items are used for [music](Music) and scripting (TODO link).
 - The main terminal at the bottom: While many commands can be performed via the GUI, it is still useful to know how to
   use the UD3 terminal directly.
 - The status- and disconnect button in the top right is mostly self-explanatory, you use it to disconnect from the UD3.
